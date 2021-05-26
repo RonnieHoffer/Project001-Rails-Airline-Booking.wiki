@@ -2,6 +2,10 @@ Welcome to the Project001-Rails-Airline-Booking wiki!
 
 The complete proposal document, including the class relationship and attribute diagram, can be viewed at the following link:
 [https://docs.google.com/document/d/1_3JXBSBO1pzAvYVpiQ6J1L7-d5AGKZEz/edit#heading=h.gjdgxs](https://docs.google.com/document/d/1_3JXBSBO1pzAvYVpiQ6J1L7-d5AGKZEz/edit#heading=h.gjdgxs)
+
+The text of the document can be viewed below:
+
+## Title Page
  
 British Airways Flight Booking System
 May 23, 2021
@@ -11,12 +15,12 @@ Hoffer Software Enterprises Ltd.
 Toronto, Canada
 
 
-# Overview
+## Overview
 
 The software described here allows passengers to create and manage their travel bookings on British Airways.  It also allows administrators to schedule the flights.
 
 
-# User Stories: Passengers and Administrators
+## User Stories: Passengers and Administrators
 
 A user can:
 1.	Create an account
@@ -43,13 +47,13 @@ For the purposes of this assignment, a user cannot choose specific seat(s) on th
 
 For the purpose of this assignment, an administrator cannot add or remove aircraft from the database, and cannot add or remove airports from the database.  Rather, the aircraft and airports will be added to the database using seeds when the application is installed on the airline’s computer system.
 
-# Classes
+## Classes
 The software has the following classes
 User	Booking	Ticket
 Flight	Aircraft	Menu_itm
 Airports		
  
-# Class Relationships
+## Class Relationships
  
 Class Relationships
 A user can have multiple bookings.
