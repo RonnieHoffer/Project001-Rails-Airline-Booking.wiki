@@ -1,7 +1,7 @@
 Welcome to the Project001-Rails-Airline-Booking wiki!
 
 The complete proposal document, including the class relationship and attribute diagram, can be viewed at the following link:
-[https://docs.google.com/document/d/1_3JXBSBO1pzAvYVpiQ6J1L7-d5AGKZEz/edit#heading=h.gjdgxs](https://docs.google.com/document/d/1_3JXBSBO1pzAvYVpiQ6J1L7-d5AGKZEz/edit#heading=h.gjdgxs)
+[https://drive.google.com/file/d/1e6Xt0BoiHoTcos4AaJJWKo30JFR3sBpf/view?usp=sharing](https://drive.google.com/file/d/1e6Xt0BoiHoTcos4AaJJWKo30JFR3sBpf/view?usp=sharing)
 
 The text of the document can be viewed below:
 
